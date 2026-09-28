@@ -1048,6 +1048,12 @@ Rotadores
 	background-image: url(images/heros/heroOrAuto.jpg);
 }
 
+.item-orientacionElectricidad{
+	background-image: url(images/heros/heroOrElectricidad.jpg);
+}
+.item-orientacionElectronica{
+	background-image: url(images/heros/heroOrElectro.jpg);
+}
 .item-borrador {
 	background-color: #1c47ba;
 }
