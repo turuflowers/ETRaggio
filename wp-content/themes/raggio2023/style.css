@@ -670,6 +670,10 @@ main
 .columna {
 	flex-direction: column;
 }
+.fila {
+	flex-direction: row;
+	flex-wrap:wrap;
+}
 
 .tabla-becas {
 	margin-bottom: 60px;
@@ -898,6 +902,14 @@ Rotadores
 .item-horarios {
 	background-image: url(images/heros/heroHorarios.jpg);
 	background-color: #c6d5f2;
+}
+.item-horariosFebrero {
+	background-image: url(images/heros/heroHorariosFebrero.jpg);
+	background-color: #c6d5f2;
+}
+
+.item-ajedrez{
+	background-image: url(images/heros/heroAjedrez.jpg);
 }
 
 .item-cate {
@@ -1328,7 +1340,6 @@ HORARIOS
 	background-repeat: no-repeat;
 }
 
-
 .cardhorario h5 {
 	color: #430DDE;
 	font-size: 1.375em;
@@ -1343,6 +1354,10 @@ HORARIOS
 
 .cardhorario:hover h5 {
 	color: #fff;
+}
+
+h5.semana{
+	font-size:1em;
 }
 
 .grupobecas {
@@ -1584,6 +1599,53 @@ ORIENTACIONES
 	padding: 5%;
 	background-color: #4a44ed;
 	font-size: 20px;
+}
+/*****************
+AJEDREZ
+******************/
+.actividad {
+	width: 27%;
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: column-reverse;
+	align-items: center;
+	justify-content: flex-end;
+}
+.actividad img {
+	max-height: 116px;
+}
+
+.cardActividad {
+	width: 48%;
+	height: 134px;
+	border-radius: 16px;
+	background-color: #fff;
+	box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.16);
+	display: flex;
+	align-items: center;
+	background-repeat: no-repeat;
+	background-position: 40px center;
+	background-size: 90px;
+	padding-left: 140px;
+	margin-bottom: 40px;
+	color:#430DDE;
+}
+
+.cardActividad h3{
+	line-height:0;
+}
+
+.ajedrez-wsp{
+	background-image: url(images/icons/icono-wsp.svg);
+}
+.ajedrez-ig{
+	background-image: url(images/icons/icono-instagram.svg);
+}
+.ajedrez-correo{
+	background-image: url(images/icons/icono-correo.svg);
+}
+.ajedrez-lichess{
+	background-image: url(images/icons/icono-Lichess.svg);
 }
 
 
@@ -1868,7 +1930,7 @@ MEDIA QUERIES
 		width: 12%;
 	}
 
-	.habilidad {
+	.habilidad, .actividad {
 		width: 33%;
 		padding: 0 24px 40px 24px;
 	}
@@ -1958,7 +2020,7 @@ MEDIA QUERIES
 			width: 100%;
 		}
 
-		.habilidad {
+		.habilidad, .actividad {
 			width: 50%;
 		}
 
@@ -2147,7 +2209,7 @@ MEDIA QUERIES
 			max-width: 90%;
 		}
 
-		.habilidad {
+		.habilidad, .actividad{
 			width: 80%;
 		}
 	}
